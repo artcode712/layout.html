@@ -1,107 +1,50 @@
 body{
-    background-color: rgb(129, 129, 255);
+    background-color: rgb(90, 87, 87);
+    
 }
 
 .yo{
-padding: 149px;
-margin: 20px;
-background-color: rgb(255, 255, 119);
+    padding: 130;
+    margin: 30;
+    background-color: rgb(244, 232, 4);
 }
-
 .flex{
-display: flex;
+    display: flex;
 }
 
-.yo2{
-    padding: 100;
-    margin: 20;
-    margin-right: 900;
-    background-color: rgb(255, 255, 119);
-}
-
-
-
-
-.flex2{
-
-display: flex;
+.red{
+    padding-right: 430px;
+    background-color: rgb(244, 232, 4);
+    
 
 }
-
-.quadrado{
-
- background-color: rgb(255, 255, 119);
-  padding: 125;
-    margin: 20;
+.yellow{
+    padding-bottom: 730px;
+    background-color: rgb(244, 232, 4);
+    
+}
+.blue{
+    
+    padding-right: 43px;
+    background-color: rgb(244, 232, 4);
+    
+}
+.green{
+    padding-bottom: 430px;
+    margin-top: 30px;
+    background-color: rgb(244, 232, 4);
+   
+}
+.greenn{
+     padding-bottom: 430px;
+     margin-top: 320px;
+    background-color: rgb(244, 232, 4);
+    
+}
+.pink{
+    padding-bottom: 430px;
+    margin-top: 30px;
+    background-color: rgb(244, 232, 4);
+    
 }
 
-.retangulo2{
-
-background-color: rgb(255, 255, 119);
-  padding: 125;
-    margin: 20;
-    margin-right: 1049;
-}
-
-.retangul2{
-background-color: rgb(8, 138, 19);
-  padding: 125;
-    margin: 20;
-    width: 285px;
-}
-
-.quadrad2{
-
-    background-color: rgb(255, 255, 119);
-  padding: 125;
-    margin: 20;
-}
-
-.flex3{
-
-display: flex;
-
-}
-
-.yo3{
-
-    background-color: rgb(255, 255, 119);
-  padding: 150;
-    margin: 20;
-    height: 520px;
-}
-
-.lado{
-background-color: rgb(255, 255, 119);
-  padding: 125;
-    margin: 20;
-    width: 455px;
-    height: 3px;
-}
-
-.lado2{
-
-background-color: rgb(255, 255, 119);
-  padding: 150;
-    margin: 20;
-height: 230px;
-width: 30px;
-
-}
-
-.lado3{
-background-color: rgb(255, 255, 119);
-  padding: 125;
-    margin: 20;
-   width: 80px;
-}
-
-.lado4{
-
-background-color: rgb(255, 255, 119);
-  padding: 150;
-    margin: 20;
-height: 230px;
-width: 30px;
-
-}
